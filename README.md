@@ -1,10 +1,10 @@
-🎟️ Ticket Booking App
+**🎟️ Ticket Booking App**
 
-Python • Tkinter • SQLite
+**Python • Tkinter • SQLite**
 
 A beginner-friendly desktop application built to practice Python fundamentals, GUI development, and database CRUD operations. The app simulates a simple real-world ticket booking system with persistent storage and basic reporting features.
 
-🧠 What I Learned / Practiced
+**🧠 What I Learned / Practiced**
 
 Building desktop user interfaces with Tkinter
 
@@ -20,7 +20,7 @@ Working with dates, files, and exports
 
 Creating PDFs programmatically with ReportLab
 
-✨ Features
+**✨ Features**
 
 Create, edit, and delete ticket bookings
 
@@ -46,7 +46,7 @@ Generate printable PDF ticket receipts
 
 Clear error messages for invalid input
 
-🖥️ Tech Stack
+**🖥️ Tech Stack**
 
 Python
 
@@ -56,14 +56,14 @@ SQLite – embedded database
 
 ReportLab – PDF generation
 
-▶️ How to Run
+**▶️ How to Run**
 pip install reportlab
 python main.py
 📌 Why This Project
 
 This project was built to simulate a real-world admin-style application, focusing on data handling, user input, and persistence rather than just visuals. It demonstrates an understanding of how frontend input connects to backend data storage in a desktop environment.
 
-🔜 Possible Improvements
+**🔜 Possible Improvements**
 
 Add user authentication
 
